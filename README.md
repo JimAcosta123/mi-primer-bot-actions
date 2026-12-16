@@ -1,1 +1,3 @@
-# mi-primer-bot-actions
+#Monitor Automático de Criptomonedas
+
+Esperando primera ejecución de GitHub Actions...
