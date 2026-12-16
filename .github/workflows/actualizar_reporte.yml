@@ -20,6 +20,8 @@ permissions:
 jobs:
   ejecutar-bot:
     runs-on: ubuntu-latest
+    env:                                    
+      MI_CLAVE: ${{ secrets.API_KEY }}
 
     steps:
       # Paso 1: Descargar tu repositorio en la máquina virtual
