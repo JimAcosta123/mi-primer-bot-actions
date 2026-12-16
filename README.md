@@ -1,3 +1,3 @@
-#Monitor Automático de Criptomonedas
+Monitor Automático de Criptomonedas
 
 Esperando primera ejecución de GitHub Actions...
