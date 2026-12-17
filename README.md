@@ -3,8 +3,8 @@
 Este repositorio se actualiza **automáticamente** usando **GitHub Actions** y Python.
 
 ### Cotización Actual
-* **Bitcoin (BTC):** `$45,956.00 USD`
-* **Ethereum (ETH):** `$1,475.31 USD`
+* **Bitcoin (BTC):** `$46,088.00 USD`
+* **Ethereum (ETH):** `$1,486.30 USD`
 
 ### Clima en Lima,PE
 * **Temperatura:** `27.1 °C`
@@ -13,4 +13,4 @@ Este repositorio se actualiza **automáticamente** usando **GitHub Actions** y P
 📈 Historial completo en [historial.csv](historial.csv)
 
 ---
-*Última actualización automática: 2026-12-17 14:56:25 UTC*
+*Última actualización automática: 2026-12-17 15:04:02 UTC*
